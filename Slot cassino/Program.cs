@@ -210,7 +210,9 @@ class Program
         while (true)
         {
             Console.Write(msg);
-            string input = Console.ReadLine().Trim();
+            var input = Console.ReadLine();
+            if (input is null)
+                return 0;
 
             if (int.TryParse(input, out int inteiro))
             {

@@ -19,8 +19,7 @@ class Slot
 
     public Slot(string nome, int multiplicador)
     {
-        if (!string.IsNullOrWhiteSpace(nome))
-            Nome = nome;
+        Nome = string.IsNullOrWhiteSpace(nome) ? string.Empty : nome;
         if (multiplicador >= 0)
             Multiplicador = multiplicador;
     }

@@ -7,8 +7,7 @@ class Jogador
 
     public Jogador(string nome, int saldo)
     {
-        if (!string.IsNullOrWhiteSpace(nome))
-            Nome = nome;
+        Nome = string.IsNullOrWhiteSpace(nome) ? string.Empty : nome;
 
         if (saldo > 0)
             Saldo = saldo;
